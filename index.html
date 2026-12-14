@@ -5,8 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cruzadas de Helenio</title>
     
-    <!-- Ícone SVG Dourado Integrado -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><linearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%231e293b'/><stop offset='100%25' stop-color='%230f172a'/></linearGradient><linearGradient id='gold' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' stop-color='%23bf953f'/><stop offset='25%25' stop-color='%23fcf6ba'/><stop offset='50%25' stop-color='%23b38728'/><stop offset='75%25' stop-color='%23fbf5b7'/><stop offset='100%25' stop-color='%23aa771c'/></linearGradient></defs><rect width='512' height='512' rx='108' fill='url(%23bg)' stroke='url(%23gold)' stroke-width='10'/ stroke-opacity='0.5'/><g transform='translate(96, 96)'><rect x='0' y='0' width='90' height='90' rx='16' fill='%230f172a' stroke='url(%23gold)' stroke-width='6'/><text x='45' y='64' font-family='sans-serif' font-weight='900' font-size='56' fill='url(%23gold)' text-anchor='middle'>H</text><rect x='110' y='0' width='90' height='90' rx='16' fill='url(%23gold)'/><rect x='220' y='0' width='90' height='90' rx='16' fill='%230f172a' stroke='url(%23gold)' stroke-width='6'/><text x='265' y='64' font-family='sans-serif' font-weight='900' font-size='56' fill='url(%23gold)' text-anchor='middle'>C</text><rect x='0' y='110' width='90' height='90' rx='16' fill='url(%23gold)'/><text x='45' y='174' font-family='sans-serif' font-weight='900' font-size='56' fill='%230f172a' text-anchor='middle'>Z</text><rect x='110' y='110' width='90' height='90' rx='16' fill='%230f172a' stroke='url(%23gold)' stroke-width='6'/><rect x='220' y='110' width='90' height='90' rx='16' fill='%230f172a' stroke='url(%23gold)' stroke-width='6'/><rect x='0' y='220' width='90' height='90' rx='16' fill='%230f172a' stroke='url(%23gold)' stroke-width='6'/><path d='M 230 230 L 310 150 L 330 170 L 250 250 Z' fill='url(%23gold)'/><path d='M 230 230 L 220 260 L 250 250 Z' fill='%23fcf6ba'/></g></svg>">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><defs><linearGradient id='bg' x1='0%25' y1='0%25' x2='100%25' y2='100%'><stop offset='0%25' stop-color='%231e293b'/><stop offset='100%25' stop-color='%230f172a'/></linearGradient><linearGradient id='gold' x1='0%25' y1='0%25' x2='100%25' y2='100%'><stop offset='0%25' stop-color='%23bf953f'/><stop offset='25%25' stop-color='%23fcf6ba'/><stop offset='50%25' stop-color='%23b38728'/><stop offset='75%25' stop-color='%23fbf5b7'/><stop offset='100%25' stop-color='%23aa771c'/></linearGradient></defs><rect width='512' height='512' rx='108' fill='url(%23bg)' stroke='url(%23gold)' stroke-width='10' stroke-opacity='0.5'/><g transform='translate(96, 96)'><rect x='0' y='0' width='90' height='90' rx='16' fill='%230f172a' stroke='url(%23gold)' stroke-width='6'/><text x='45' y='64' font-family='sans-serif' font-weight='900' font-size='56' fill='url(%23gold)' text-anchor='middle'>H</text><rect x='110' y='0' width='90' height='90' rx='16' fill='url(%23gold)'/><rect x='220' y='0' width='90' height='90' rx='16' fill='%230f172a' stroke='url(%23gold)' stroke-width='6'/><text x='265' y='64' font-family='sans-serif' font-weight='900' font-size='56' fill='url(%23gold)' text-anchor='middle'>C</text><rect x='0' y='110' width='90' height='90' rx='16' fill='url(%23gold)'/><text x='45' y='174' font-family='sans-serif' font-weight='900' font-size='56' fill='%230f172a' text-anchor='middle'>Z</text><rect x='110' y='110' width='90' height='90' rx='16' fill='%230f172a' stroke='url(%23gold)' stroke-width='6'/><rect x='220' y='110' width='90' height='90' rx='16' fill='%230f172a' stroke='url(%23gold)' stroke-width='6'/><rect x='0' y='220' width='90' height='90' rx='16' fill='%230f172a' stroke='url(%23gold)' stroke-width='6'/><path d='M 230 230 L 310 150 L 330 170 L 250 250 Z' fill='url(%23gold)'/><path d='M 230 230 L 220 260 L 250 250 Z' fill='%23fcf6ba'/></g></svg>">
 
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,22 +13,59 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     
     <style>
+        :root {
+            --bg-image-url: url('https://raw.githubusercontent.com/Helenioht/Cruzadas/main/voohimalaia.jpg');
+            --accent-color: #d97706;
+            --accent-hover: #f59e0b;
+            --accent-soft: rgba(217, 119, 6, 0.22);
+            --accent-text: #fbbf24;
+            --active-cell-bg: #2563eb;
+        }
+
         body {
             font-family: 'Inter', sans-serif;
-            background: #0f172a url('https://i.ibb.co/N245pV0g/1000046888.jpg') no-repeat center center fixed;
+            background-color: #0f172a;
+            background-image:
+                linear-gradient(135deg, rgba(15, 23, 42, 0.72), rgba(30, 41, 59, 0.65)),
+                var(--bg-image-url),
+                radial-gradient(circle at top left, var(--accent-soft), transparent 55%),
+                radial-gradient(circle at bottom right, rgba(37, 99, 235, 0.25), transparent 55%);
+            background-position: center center;
             background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
             min-height: 100vh;
         }
 
-        .gold-text {
-            background: linear-gradient(135deg, #bf953f 0%, #fcf6ba 25%, #b38728 50%, #fbf5b7 75%, #aa771c 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            filter: drop-shadow(0px 2px 4px rgba(0, 0, 0, 0.8));
+        .word-panel-bg {
+            background-color: rgba(15, 23, 42, 0.85);
+            background-image:
+                linear-gradient(135deg, rgba(15, 23, 42, 0.78), rgba(30, 41, 59, 0.74)),
+                var(--bg-image-url),
+                radial-gradient(circle at top left, var(--accent-soft), transparent 60%),
+                radial-gradient(circle at bottom right, rgba(37, 99, 235, 0.22), transparent 60%);
+            background-position: center center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: scroll;
+        }
+
+        .accent-title {
+            color: var(--accent-text);
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+        }
+
+        .btn-accent {
+            background-color: var(--accent-color);
+            color: #0f172a;
+        }
+
+        .btn-accent:hover {
+            background-color: var(--accent-hover);
         }
 
         .glass-panel {
-            background: rgba(15, 23, 42, 0.80);
+            background: rgba(15, 23, 42, 0.84);
             backdrop-filter: blur(16px);
             -webkit-backdrop-filter: blur(16px);
             border: 1px solid rgba(255, 255, 255, 0.12);
@@ -73,7 +109,7 @@
         }
 
         .cw-cell.cell-active {
-            background-color: #2563eb !important;
+            background-color: var(--active-cell-bg) !important;
         }
 
         .cw-cell.cell-active input {
@@ -126,7 +162,7 @@
 
         .clue-item.active-clue {
             background-color: #eff6ff;
-            border-left-color: #2563eb;
+            border-left-color: var(--active-cell-bg);
             color: #1e40af;
             font-weight: 600;
         }
@@ -134,6 +170,29 @@
         .clue-item.completed-clue {
             opacity: 0.5;
             text-decoration: line-through;
+        }
+
+        /* Ponteiro Virtual */
+        #virtualPointer {
+            position: fixed;
+            left: 50%;
+            top: 50%;
+            width: 24px;
+            height: 24px;
+            margin-left: -12px;
+            margin-top: -12px;
+            border-radius: 9999px;
+            border: 2px solid #ffffff;
+            background: var(--accent-color);
+            box-shadow: 0 0 0 3px rgba(15, 23, 42, 0.75), 0 8px 18px rgba(0, 0, 0, 0.5);
+            pointer-events: none;
+            z-index: 9999;
+            display: none;
+            transition: transform 0.08s ease;
+        }
+
+        #virtualPointer.clicking {
+            transform: scale(0.75);
         }
 
         ::-webkit-scrollbar {
@@ -152,193 +211,296 @@
 </head>
 <body class="p-3 md:p-5 text-slate-800">
 
-    <!-- Cabeçalho -->
+    <div id="virtualPointer" aria-hidden="true"></div>
+
     <header class="max-w-7xl mx-auto flex items-center justify-center gap-3 mb-4">
         <svg class="w-8 h-8 md:w-9 h-9 drop-shadow-md flex-shrink-0" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-                <linearGradient id="headerBg" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#1e293b"/>
-                    <stop offset="100%" stop-color="#0f172a"/>
-                </linearGradient>
-                <linearGradient id="headerGold" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#bf953f"/>
-                    <stop offset="25%" stop-color="#fcf6ba"/>
-                    <stop offset="50%" stop-color="#b38728"/>
-                    <stop offset="75%" stop-color="#fbf5b7"/>
-                    <stop offset="100%" stop-color="#aa771c"/>
-                </linearGradient>
-            </defs>
-            <rect width="512" height="512" rx="108" fill="url(#headerBg)" stroke="url(#headerGold)" stroke-width="12" stroke-opacity="0.6"/>
+            <rect width="512" height="512" rx="108" fill="#0f172a" stroke="#f59e0b" stroke-width="12" stroke-opacity="0.6"/>
             <g transform="translate(96, 96)">
-                <rect x="0" y="0" width="90" height="90" rx="16" fill="#0f172a" stroke="url(#headerGold)" stroke-width="6"/>
-                <text x="45" y="64" font-family="sans-serif" font-weight="900" font-size="56" fill="url(#headerGold)" text-anchor="middle">H</text>
-                <rect x="110" y="0" width="90" height="90" rx="16" fill="url(#headerGold)"/>
-                <rect x="220" y="0" width="90" height="90" rx="16" fill="#0f172a" stroke="url(#headerGold)" stroke-width="6"/>
-                <text x="265" y="64" font-family="sans-serif" font-weight="900" font-size="56" fill="url(#headerGold)" text-anchor="middle">C</text>
-                <rect x="0" y="110" width="90" height="90" rx="16" fill="url(#headerGold)"/>
+                <rect x="0" y="0" width="90" height="90" rx="16" fill="#0f172a" stroke="#f59e0b" stroke-width="6"/>
+                <text x="45" y="64" font-family="sans-serif" font-weight="900" font-size="56" fill="#fbbf24" text-anchor="middle">H</text>
+                <rect x="110" y="0" width="90" height="90" rx="16" fill="#f59e0b"/>
+                <rect x="220" y="0" width="90" height="90" rx="16" fill="#0f172a" stroke="#f59e0b" stroke-width="6"/>
+                <text x="265" y="64" font-family="sans-serif" font-weight="900" font-size="56" fill="#fbbf24" text-anchor="middle">C</text>
+                <rect x="0" y="110" width="90" height="90" rx="16" fill="#f59e0b"/>
                 <text x="45" y="174" font-family="sans-serif" font-weight="900" font-size="56" fill="#0f172a" text-anchor="middle">Z</text>
-                <rect x="110" y="110" width="90" height="90" rx="16" fill="#0f172a" stroke="url(#headerGold)" stroke-width="6"/>
-                <rect x="220" y="110" width="90" height="90" rx="16" fill="#0f172a" stroke="url(#headerGold)" stroke-width="6"/>
-                <rect x="0" y="220" width="90" height="90" rx="16" fill="#0f172a" stroke="url(#headerGold)" stroke-width="6"/>
-                <path d="M 230 230 L 310 150 L 330 170 L 250 250 Z" fill="url(#headerGold)"/>
-                <path d="M 230 230 L 220 260 L 250 250 Z" fill="#fcf6ba"/>
+                <rect x="110" y="110" width="90" height="90" rx="16" fill="#0f172a" stroke="#f59e0b" stroke-width="6"/>
+                <rect x="220" y="110" width="90" height="90" rx="16" fill="#0f172a" stroke="#f59e0b" stroke-width="6"/>
+                <rect x="0" y="220" width="90" height="90" rx="16" fill="#0f172a" stroke="#f59e0b" stroke-width="6"/>
+                <path d="M 230 230 L 310 150 L 330 170 L 250 250 Z" fill="#f59e0b"/>
+                <path d="M 230 230 L 220 260 L 250 250 Z" fill="#fef08a"/>
             </g>
         </svg>
-        <h1 class="text-xl md:text-2xl font-black tracking-wider uppercase gold-text">Cruzadas de Helenio</h1>
+        <h1 id="appTitle" class="text-xl md:text-2xl font-black tracking-wider uppercase accent-title">Cruzadas de Helenio</h1>
     </header>
 
     <main class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-5">
         
-        <!-- Painel Lateral -->
         <section class="lg:col-span-4 glass-panel rounded-2xl p-4 text-white shadow-2xl flex flex-col justify-between">
             <div>
                 <div class="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
-                    <div class="flex items-center gap-2">
-                        <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                        <h2 class="text-sm font-bold tracking-wide uppercase text-slate-200">Painel de Jogos</h2>
-                    </div>
-                    <button id="exitBtn" class="bg-red-600/80 hover:bg-red-600 text-white text-xs font-semibold px-2.5 py-1 rounded-lg transition duration-200 shadow">🚪 Sair</button>
+                    <h2 id="panelTitle" class="text-sm font-bold tracking-wide uppercase text-slate-200">Painel de Jogos</h2>
+                    <button id="exitBtn" class="bg-red-600/80 hover:bg-red-600 text-white text-xs font-semibold px-2.5 py-1 rounded-lg transition duration-200 shadow">Sair</button>
                 </div>
 
                 <div class="space-y-3">
-                    <div>
-                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Dimensão da Grade</label>
-                        <select id="gridSize" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white focus:ring-2 focus:ring-amber-500 outline-none">
-                            <option value="10">10 × 10 (Pequena)</option>
-                            <option value="12" selected>12 × 12 (Média)</option>
-                            <option value="15">15 × 15 (Grande)</option>
-                        </select>
+                    <div class="grid grid-cols-2 gap-2">
+                        <div>
+                            <label id="langLabel" class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Idioma</label>
+                            <select id="languageSelect" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white outline-none">
+                                <option value="pt" selected>Português (PT)</option>
+                                <option value="en">English (EN)</option>
+                                <option value="es">Español (ES)</option>
+                                <option value="fr">Français (FR)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label id="sizeLabel" class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Grade</label>
+                            <select id="gridSize" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white outline-none">
+                                <option value="10">10 × 10</option>
+                                <option value="12" selected>12 × 12</option>
+                                <option value="15">15 × 15</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Painel de Cores -->
+                    <div class="bg-slate-900/60 border border-white/10 rounded-xl p-2.5">
+                        <label id="colorPanelLabel" class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Painel de Cores</label>
+                        <div class="flex items-center justify-between gap-2">
+                            <div class="flex items-center gap-1.5">
+                                <button type="button" data-theme="amber" class="w-6 h-6 rounded-full bg-amber-500 border border-white/40" title="Ouro"></button>
+                                <button type="button" data-theme="emerald" class="w-6 h-6 rounded-full bg-emerald-500 border border-white/40" title="Esmeralda"></button>
+                                <button type="button" data-theme="sky" class="w-6 h-6 rounded-full bg-sky-500 border border-white/40" title="Safira"></button>
+                                <button type="button" data-theme="rose" class="w-6 h-6 rounded-full bg-rose-500 border border-white/40" title="Rubi"></button>
+                            </div>
+                            <div class="flex items-center gap-1.5">
+                                <span id="customColorText" class="text-[11px] text-slate-300">Cor:</span>
+                                <input type="color" id="customColorPicker" value="#d97706" class="w-7 h-6 bg-transparent border-0 cursor-pointer">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ponteiro de Mouse Virtual -->
+                    <div class="bg-slate-900/60 border border-white/10 rounded-xl p-2.5">
+                        <div class="flex items-center justify-between mb-2">
+                            <span id="pointerLabel" class="text-[11px] font-semibold uppercase tracking-wider text-slate-300">Mouse Virtual</span>
+                            <button type="button" id="togglePointerBtn" class="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-700 hover:bg-slate-600 text-white">Ativar</button>
+                        </div>
+                        <div id="pointerControls" class="hidden space-y-1.5">
+                            <div class="grid grid-cols-3 gap-1 max-w-[140px] mx-auto text-xs font-bold">
+                                <div></div>
+                                <button type="button" id="ptrUp" class="bg-slate-800 hover:bg-slate-700 py-1 rounded border border-slate-600">↑</button>
+                                <div></div>
+                                <button type="button" id="ptrLeft" class="bg-slate-800 hover:bg-slate-700 py-1 rounded border border-slate-600">←</button>
+                                <button type="button" id="ptrClick" class="btn-accent py-1 rounded text-[10px]">OK</button>
+                                <button type="button" id="ptrRight" class="bg-slate-800 hover:bg-slate-700 py-1 rounded border border-slate-600">→</button>
+                                <div></div>
+                                <button type="button" id="ptrDown" class="bg-slate-800 hover:bg-slate-700 py-1 rounded border border-slate-600">↓</button>
+                                <div></div>
+                            </div>
+                        </div>
                     </div>
 
                     <div>
-                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Origem das Palavras</label>
-                        <select id="wordSource" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white focus:ring-2 focus:ring-amber-500 outline-none">
-                            <option value="random">🔀 Aleatório do Banco</option>
-                            <option value="default">📚 Banco Padrão</option>
-                            <option value="custom">✏️ Personalizado</option>
+                        <label id="sourceLabel" class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Origem das Palavras</label>
+                        <select id="wordSource" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white outline-none">
+                            <option value="random">Aleatório (Idioma Selecionado)</option>
+                            <option value="default">Lista Padrão do Idioma</option>
+                            <option value="custom">Personalizado</option>
                         </select>
                     </div>
 
-                    <!-- Opções para Aleatório -->
                     <div id="randomOptions" class="space-y-2">
                         <div>
-                            <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Quantidade de Palavras</label>
-                            <input type="number" id="wordCount" min="5" max="20" value="10" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white focus:ring-2 focus:ring-amber-500 outline-none">
+                            <label id="countLabel" class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Quantidade de Palavras</label>
+                            <input type="number" id="wordCount" min="3" max="20" value="10" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white outline-none">
                         </div>
                         <div class="grid grid-cols-2 gap-2">
                             <div>
-                                <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Tamanho Mínimo</label>
-                                <input type="number" id="minLength" min="3" max="8" value="3" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white focus:ring-2 focus:ring-amber-500 outline-none">
+                                <label id="minLabel" class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Mínimo</label>
+                                <input type="number" id="minLength" min="3" max="10" value="3" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white outline-none">
                             </div>
                             <div>
-                                <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Tamanho Máximo</label>
-                                <input type="number" id="maxLength" min="4" max="12" value="8" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white focus:ring-2 focus:ring-amber-500 outline-none">
+                                <label id="maxLabel" class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Máximo</label>
+                                <input type="number" id="maxLength" min="3" max="12" value="10" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white outline-none">
                             </div>
                         </div>
                     </div>
 
-                    <div id="customWordsArea" class="hidden">
-                        <label class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">Lista (PALAVRA: DICA)</label>
-                        <textarea id="customWords" rows="4" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs font-mono text-white placeholder-slate-400 focus:ring-2 focus:ring-amber-500 outline-none" placeholder="CASA: Local onde se mora&#10;SOL: Estrela central"></textarea>
+                    <div id="customWordsArea" class="hidden word-panel-bg rounded-xl p-2.5 border border-white/20 shadow-inner">
+                        <label id="customLabel" class="block text-[11px] font-semibold uppercase tracking-wider text-amber-200 mb-1 drop-shadow">Painel das Palavras (PALAVRA: DICA)</label>
+                        <textarea id="customWords" rows="4" class="w-full word-panel-bg border border-white/20 rounded-lg p-2 text-xs font-mono text-white placeholder-slate-300/80 outline-none" placeholder="CASA: Local onde se mora&#10;SOL: Estrela central"></textarea>
+                    </div>
+
+                    <div>
+                        <label id="bgLabel" class="block text-[11px] font-semibold uppercase tracking-wider text-slate-300 mb-1">URL da Imagem de Fundo</label>
+                        <input type="text" id="bgUrlInput" value="https://raw.githubusercontent.com/Helenioht/Cruzadas/main/voohimalaia.jpg" class="w-full bg-slate-800/90 border border-slate-600 rounded-lg p-2 text-xs text-white outline-none">
+                        <p id="bgStatusText" class="text-[11px] text-slate-400 mt-1">Verificando imagem...</p>
                     </div>
                 </div>
             </div>
 
             <div class="space-y-2 mt-5 pt-3 border-t border-white/10">
-                <button id="generateBtn" class="w-full bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold py-2.5 px-4 rounded-xl shadow-lg transition duration-200 flex items-center justify-center gap-2 text-sm">
-                    <span>🧩</span> Gerar Nova Cruzada
+                <button id="generateBtn" class="w-full btn-accent font-bold py-2.5 px-4 rounded-xl shadow-lg transition duration-200 text-sm">
+                    Gerar Nova Cruzada
                 </button>
                 <div class="grid grid-cols-2 gap-2">
-                    <button id="checkBtn" class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2 px-3 rounded-xl text-xs transition duration-200 flex items-center justify-center gap-1 shadow">
-                        <span>✅</span> Verificar
+                    <button id="checkBtn" class="bg-emerald-600 hover:bg-emerald-500 text-white font-semibold py-2 px-3 rounded-xl text-xs transition duration-200 shadow">
+                        Verificar
                     </button>
-                    <button id="clearBtn" class="bg-slate-700 hover:bg-slate-600 text-slate-200 font-semibold py-2 px-3 rounded-xl text-xs transition duration-200 flex items-center justify-center gap-1 shadow">
-                        <span>🗑️</span> Limpar
+                    <button id="clearBtn" class="bg-slate-700 hover:bg-slate-600 text-slate-200 font-semibold py-2 px-3 rounded-xl text-xs transition duration-200 shadow">
+                        Limpar
                     </button>
                 </div>
             </div>
         </section>
 
-        <!-- Área Principal -->
         <section class="lg:col-span-8 glass-card rounded-2xl p-4 md:p-5 shadow-2xl flex flex-col justify-between">
             <div class="flex-1 flex flex-col items-center justify-center">
                 <div id="crosswordContainer" class="p-2 bg-slate-900/5 rounded-xl border border-slate-200/80 overflow-x-auto max-w-full">
-                    <p class="text-slate-500 font-medium my-12 text-center text-sm">Clique em "Gerar Nova Cruzada" para iniciar.</p>
+                    <p id="emptyMessage" class="text-slate-500 font-medium my-12 text-center text-sm">Clique em "Gerar Nova Cruzada" para iniciar.</p>
                 </div>
             </div>
 
-            <!-- Dicas -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4 pt-3 border-t border-slate-200">
                 <div>
-                    <h3 class="flex items-center gap-1 font-bold text-xs text-slate-800 uppercase tracking-wider mb-2">
-                        <span class="text-amber-600">➡️</span> Horizontais
-                    </h3>
+                    <h3 id="horizTitle" class="font-bold text-xs text-slate-800 uppercase tracking-wider mb-2">→ Horizontais</h3>
                     <ul id="cluesHorizontal" class="text-xs space-y-1 max-h-36 overflow-y-auto pr-1"></ul>
                 </div>
                 <div>
-                    <h3 class="flex items-center gap-1 font-bold text-xs text-slate-800 uppercase tracking-wider mb-2">
-                        <span class="text-amber-600">⬇️</span> Verticais
-                    </h3>
+                    <h3 id="vertTitle" class="font-bold text-xs text-slate-800 uppercase tracking-wider mb-2">↓ Verticais</h3>
                     <ul id="cluesVertical" class="text-xs space-y-1 max-h-36 overflow-y-auto pr-1"></ul>
                 </div>
             </div>
         </section>
     </main>
 
-    <!-- Modal Vitória -->
     <div id="winModal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4">
         <div class="bg-white rounded-2xl max-w-md w-full p-6 text-center shadow-2xl border border-amber-300">
             <div class="text-4xl mb-2">🏆</div>
-            <h3 class="text-2xl font-black text-slate-900 mb-1">Parabéns!</h3>
-            <p class="text-slate-600 text-sm mb-6">Você completou a cruzada!</p>
-            <button id="modalCloseBtn" class="w-full bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold py-2.5 rounded-xl shadow transition duration-200">Jogar Novamente</button>
+            <h3 id="winTitle" class="text-2xl font-black text-slate-900 mb-1">Parabéns!</h3>
+            <p id="winDesc" class="text-slate-600 text-sm mb-6">Você completou a cruzada!</p>
+            <button id="modalCloseBtn" class="w-full btn-accent font-bold py-2.5 rounded-xl shadow transition duration-200">Jogar Novamente</button>
         </div>
     </div>
 
     <footer class="max-w-7xl mx-auto text-center mt-6 text-white/70 text-xs font-medium drop-shadow">
-        <p>✦ Cruzadas de Helenio © 2026 ✦</p>
+        <p>• Cruzadas de Helenio © 2026 •</p>
     </footer>
 
     <script>
-        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-        function playSound(type) {
-            if (audioCtx.state === 'suspended') audioCtx.resume();
-            const osc = audioCtx.createOscillator(), gain = audioCtx.createGain();
-            osc.connect(gain); gain.connect(audioCtx.destination);
-            const now = audioCtx.currentTime;
-            if (type === 'wordSuccess') {
-                osc.type='triangle'; osc.frequency.setValueAtTime(523.25,now); osc.frequency.setValueAtTime(659.25,now+.1); osc.frequency.setValueAtTime(783.99,now+.2);
-                gain.gain.setValueAtTime(.15,now); gain.gain.exponentialRampToValueAtTime(.01,now+.4); osc.start(now); osc.stop(now+.4);
-            } else if (type === 'error') {
-                osc.type='sawtooth'; osc.frequency.setValueAtTime(150,now); osc.frequency.linearRampToValueAtTime(100,now+.15);
-                gain.gain.setValueAtTime(.1,now); gain.gain.exponentialRampToValueAtTime(.01,now+.15); osc.start(now); osc.stop(now+.15);
-            } else if (type === 'gameWin') {
-                [523.25,659.25,783.99,1046.5].forEach((f,i)=>{
-                    const o=audioCtx.createOscillator(),g=audioCtx.createGain(); o.connect(g); g.connect(audioCtx.destination); o.type='sine';
-                    o.frequency.value=f; g.gain.setValueAtTime(.15,now+i*.12); g.gain.exponentialRampToValueAtTime(.01,now+i*.12+.3);
-                    o.start(now+i*.12); o.stop(now+i*.12+.3);
-                });
+        const i18n = {
+            pt: {
+                title: "Cruzadas de Helenio", panel: "Painel de Jogos", exit: "Sair",
+                lang: "Idioma", size: "Grade", colorPanel: "Painel de Cores", customColor: "Cor:",
+                pointer: "Mouse Virtual", activate: "Ativar", deactivate: "Desativar",
+                source: "Origem das Palavras", count: "Quantidade de Palavras", min: "Mínimo", max: "Máximo",
+                custom: "Painel das Palavras (PALAVRA: DICA)", bg: "URL da Imagem de Fundo",
+                generate: "Gerar Nova Cruzada", check: "Verificar", clear: "Limpar",
+                empty: 'Clique em "Gerar Nova Cruzada" para iniciar.',
+                horiz: "→ Horizontais", vert: "↓ Verticais",
+                winTitle: "Parabéns!", winDesc: "Você completou a cruzada!", playAgain: "Jogar Novamente"
+            },
+            en: {
+                title: "Helenio Crosswords", panel: "Game Panel", exit: "Exit",
+                lang: "Language", size: "Grid", colorPanel: "Color Panel", customColor: "Color:",
+                pointer: "Virtual Mouse", activate: "Enable", deactivate: "Disable",
+                source: "Word Source", count: "Word Count", min: "Min", max: "Max",
+                custom: "Words Panel (WORD: CLUE)", bg: "Background Image URL",
+                generate: "Generate Crossword", check: "Check", clear: "Clear",
+                empty: 'Click "Generate Crossword" to start.',
+                horiz: "→ Across", vert: "↓ Down",
+                winTitle: "Congratulations!", winDesc: "You completed the crossword!", playAgain: "Play Again"
+            },
+            es: {
+                title: "Crucigramas de Helenio", panel: "Panel de Juego", exit: "Salir",
+                lang: "Idioma", size: "Cuadrícula", colorPanel: "Panel de Colores", customColor: "Color:",
+                pointer: "Ratón Virtual", activate: "Activar", deactivate: "Desactivar",
+                source: "Origen de Palabras", count: "Cantidad de Palabras", min: "Mínimo", max: "Máximo",
+                custom: "Panel de Palabras (PALABRA: PISTA)", bg: "URL de Imagen de Fondo",
+                generate: "Generar Crucigrama", check: "Verificar", clear: "Limpiar",
+                empty: 'Haz clic en "Generar Crucigrama" para empezar.',
+                horiz: "→ Horizontales", vert: "↓ Verticales",
+                winTitle: "¡Felicidades!", winDesc: "¡Completaste el crucigrama!", playAgain: "Jugar de Nuevo"
+            },
+            fr: {
+                title: "Mots Croisés d'Helenio", panel: "Panneau de Jeu", exit: "Quitter",
+                lang: "Langue", size: "Grille", colorPanel: "Panneau de Couleurs", customColor: "Couleur :",
+                pointer: "Souris Virtuelle", activate: "Activer", deactivate: "Désactiver",
+                source: "Origine des Mots", count: "Nombre de Mots", min: "Min", max: "Max",
+                custom: "Panneau des Mots (MOT : INDICE)", bg: "URL de l'Image de Fond",
+                generate: "Générer la Grille", check: "Vérifier", clear: "Effacer",
+                empty: 'Cliquez sur "Générer la Grille" pour commencer.',
+                horiz: "→ Horizontal", vert: "↓ Vertical",
+                winTitle: "Bravo !", winDesc: "Vous avez terminé la grille !", playAgain: "Rejouer"
             }
-        }
+        };
 
-        const defaultWords = [
-            {word:"AMOR",clue:"Sentimento de afeto"},{word:"CASA",clue:"Lugar de morar"},{word:"SOL",clue:"Estrela do sistema"},
-            {word:"MAR",clue:"Massa de água salgada"},{word:"FOGO",clue:"Combustão com calor"},{word:"ARVORE",clue:"Planta com tronco"},
-            {word:"LIVRO",clue:"Volume com textos"},{word:"CIDADE",clue:"Centro urbano"},{word:"GATO",clue:"Felino doméstico"},
-            {word:"CAVALO",clue:"Equino de montaria"},{word:"ESCOLA",clue:"Local de ensino"},{word:"FAMILIA",clue:"Parentesco"},
-            {word:"NOITE",clue:"Período escuro"},{word:"AGUA",clue:"Essencial à vida"},{word:"TERRA",clue:"Nosso planeta"},
-            {word:"FLOR",clue:"Parte da planta"},{word:"PAZ",clue:"Ausência de conflito"},{word:"VIDA",clue:"Existência"},
-            {word:"CÉU",clue:"Espaço celeste"},{word:"LUZ",clue:"Permite enxergar"},{word:"PONTE",clue:"Liga caminhos"},
-            {word:"RIO",clue:"Água corrente"},{word:"PEDRA",clue:"Material duro"},{word:"OURO",clue:"Metal precioso"},
-            {word:"FLORESTA",clue:"Área com árvores"},{word:"MONTANHA",clue:"Elevação do terreno"},{word:"ESTRELA",clue:"Corpo celeste"}
-        ];
+        const wordBanksByLang = {
+            pt: [
+                {word:"AMOR",clue:"Sentimento de afeto"},{word:"CASA",clue:"Lugar de morar"},{word:"SOL",clue:"Estrela do sistema"},
+                {word:"MAR",clue:"Massa de água salgada"},{word:"FOGO",clue:"Combustão com calor"},{word:"ARVORE",clue:"Planta com tronco"},
+                {word:"LIVRO",clue:"Volume com textos"},{word:"CIDADE",clue:"Centro urbano"},{word:"GATO",clue:"Felino doméstico"},
+                {word:"CAVALO",clue:"Equino de montaria"},{word:"ESCOLA",clue:"Local de ensino"},{word:"FAMILIA",clue:"Parentesco"},
+                {word:"NOITE",clue:"Período escuro"},{word:"AGUA",clue:"Essencial à vida"},{word:"TERRA",clue:"Nosso planeta"},
+                {word:"FLOR",clue:"Parte da planta"},{word:"PAZ",clue:"Ausência de conflito"},{word:"VIDA",clue:"Existência"},
+                {word:"CEU",clue:"Espaço celeste"},{word:"LUZ",clue:"Permite enxergar"},{word:"PONTE",clue:"Liga caminhos"},
+                {word:"RIO",clue:"Água corrente"},{word:"PEDRA",clue:"Material duro"},{word:"OURO",clue:"Metal precioso"},
+                {word:"VENTO",clue:"Ar em movimento"},{word:"CHUVA",clue:"Água das nuvens"},{word:"CAMPO",clue:"Área aberta"},
+                {word:"ESTRADA",clue:"Via de ligação"},{word:"PORTA",clue:"Entrada"},{word:"JANELA",clue:"Abertura com vidro"},
+                {word:"MESA",clue:"Móvel plano"},{word:"CHAVE",clue:"Abre fechadura"},{word:"MAPA",clue:"Carta geográfica"},
+                {word:"ILHA",clue:"Terra cercada de água"},{word:"PRAIA",clue:"Areia junto ao mar"},{word:"BARCO",clue:"Embarcação"},
+                {word:"SONHO",clue:"Imagem ao dormir"},{word:"MUSICA",clue:"Arte dos sons"},{word:"JARDIM",clue:"Cultivo de plantas"}
+            ],
+            en: [
+                {word:"SUN",clue:"Star at the center"},{word:"MOON",clue:"Earth's natural satellite"},{word:"STAR",clue:"Shining night body"},
+                {word:"WATER",clue:"Clear liquid of life"},{word:"FIRE",clue:"Heat and light"},{word:"EARTH",clue:"Our planet"},
+                {word:"TREE",clue:"Tall woody plant"},{word:"RIVER",clue:"Flowing stream"},{word:"OCEAN",clue:"Vast salt water"},
+                {word:"BOOK",clue:"Pages with stories"},{word:"HOUSE",clue:"Place to live"},{word:"SCHOOL",clue:"Place to learn"},
+                {word:"FRIEND",clue:"Trusted companion"},{word:"LIGHT",clue:"Makes things visible"},{word:"NIGHT",clue:"Dark part of day"},
+                {word:"STONE",clue:"Hard mineral"},{word:"GOLD",clue:"Precious yellow metal"},{word:"WIND",clue:"Moving air"},
+                {word:"RAIN",clue:"Water from clouds"},{word:"BRIDGE",clue:"Crosses a river"},{word:"ISLAND",clue:"Land surrounded by water"},
+                {word:"GARDEN",clue:"Outdoor flower plot"},{word:"MUSIC",clue:"Art of sound"},{word:"DREAM",clue:"Thoughts during sleep"}
+            ],
+            es: [
+                {word:"SOL",clue:"Estrella central"},{word:"LUNA",clue:"Satélite de la Tierra"},{word:"MAR",clue:"Agua salada"},
+                {word:"FUEGO",clue:"Calor y llama"},{word:"AGUA",clue:"Líquido vital"},{word:"TIERRA",clue:"Nuestro planeta"},
+                {word:"ARBOL",clue:"Planta con tronco"},{word:"RIO",clue:"Corriente de agua"},{word:"LIBRO",clue:"Obra impresa"},
+                {word:"CASA",clue:"Vivienda"},{word:"CIUDAD",clue:"Núcleo urbano"},{word:"AMIGO",clue:"Compañero leal"},
+                {word:"LUZ",clue:"Claridad visible"},{word:"NOCHE",clue:"Tiempo oscuro"},{word:"PIEDRA",clue:"Roca dura"},
+                {word:"ORO",clue:"Metal precioso"},{word:"VIENTO",clue:"Aire en movimiento"},{word:"LLUVIA",clue:"Agua de las nubes"},
+                {word:"PUENTE",clue:"Une dos orillas"},{word:"ISLA",clue:"Tierra rodeada de mar"},{word:"JARDIN",clue:"Espacio con flores"},
+                {word:"MUSICA",clue:"Arte de los sonidos"},{word:"SUENO",clue:"Imagen al dormir"},{word:"CAMPO",clue:"Terreno abierto"}
+            ],
+            fr: [
+                {word:"SOLEIL",clue:"Étoile du système"},{word:"LUNE",clue:"Satellite naturel"},{word:"MER",clue:"Étendue d'eau salée"},
+                {word:"FEU",clue:"Chaleur et flamme"},{word:"EAU",clue:"Liquide essentiel"},{word:"TERRE",clue:"Notre planète"},
+                {word:"ARBRE",clue:"Plante à tronc"},{word:"RIVIERE",clue:"Cours d'eau"},{word:"LIVRE",clue:"Volume de pages"},
+                {word:"MAISON",clue:"Lieu d'habitation"},{word:"VILLE",clue:"Centre urbain"},{word:"AMI",clue:"Compagnon proche"},
+                {word:"LUMIERE",clue:"Ce qui éclaire"},{word:"NUIT",clue:"Période sombre"},{word:"PIERRE",clue:"Matière dure"},
+                {word:"OR",clue:"Métal précieux"},{word:"VENT",clue:"Air qui souffle"},{word:"PLUIE",clue:"Eau des nuages"},
+                {word:"PONT",clue:"Relie deux rives"},{word:"ILE",clue:"Terre entourée d'eau"},{word:"JARDIN",clue:"Espace fleuri"},
+                {word:"MUSIQUE",clue:"Art des sons"},{word:"REVE",clue:"Image du sommeil"},{word:"CHAMP",clue:"Terre cultivée"}
+            ]
+        };
+
+        const presetThemes = {
+            amber: { accent: "#d97706", hover: "#f59e0b", soft: "rgba(217, 119, 6, 0.22)", text: "#fbbf24", active: "#2563eb" },
+            emerald: { accent: "#059669", hover: "#10b981", soft: "rgba(16, 185, 129, 0.22)", text: "#34d399", active: "#0d9488" },
+            sky: { accent: "#0284c7", hover: "#0ea5e9", soft: "rgba(14, 165, 233, 0.22)", text: "#38bdf8", active: "#2563eb" },
+            rose: { accent: "#e11d48", hover: "#f43f5e", soft: "rgba(244, 63, 94, 0.22)", text: "#fb7185", active: "#9333ea" }
+        };
 
         let grid = [], placedWords = [], gridSize = 12, activeDirection = 'horizontal', activeCell = {r:-1,c:-1}, completedWordsSet = new Set();
 
+        const languageSelect = document.getElementById('languageSelect');
         const wordSourceSelect = document.getElementById('wordSource');
         const customWordsArea = document.getElementById('customWordsArea');
         const randomOptions = document.getElementById('randomOptions');
         const customWordsTextarea = document.getElementById('customWords');
+        const bgUrlInput = document.getElementById('bgUrlInput');
+        const bgStatusText = document.getElementById('bgStatusText');
         const gridSizeSelect = document.getElementById('gridSize');
         const wordCountInput = document.getElementById('wordCount');
         const minLengthInput = document.getElementById('minLength');
@@ -352,7 +514,134 @@
         const cluesVerticalEl = document.getElementById('cluesVertical');
         const winModal = document.getElementById('winModal');
         const modalCloseBtn = document.getElementById('modalCloseBtn');
+        const customColorPicker = document.getElementById('customColorPicker');
 
+        // Idiomas
+        function applyLanguage(lang) {
+            const t = i18n[lang] || i18n.pt;
+            document.title = t.title;
+            document.getElementById('appTitle').textContent = t.title;
+            document.getElementById('panelTitle').textContent = t.panel;
+            document.getElementById('exitBtn').textContent = t.exit;
+            document.getElementById('langLabel').textContent = t.lang;
+            document.getElementById('sizeLabel').textContent = t.size;
+            document.getElementById('colorPanelLabel').textContent = t.colorPanel;
+            document.getElementById('customColorText').textContent = t.customColor;
+            document.getElementById('pointerLabel').textContent = t.pointer;
+            document.getElementById('togglePointerBtn').textContent = pointerEnabled ? t.deactivate : t.activate;
+            document.getElementById('sourceLabel').textContent = t.source;
+            document.getElementById('countLabel').textContent = t.count;
+            document.getElementById('minLabel').textContent = t.min;
+            document.getElementById('maxLabel').textContent = t.max;
+            document.getElementById('customLabel').textContent = t.custom;
+            document.getElementById('bgLabel').textContent = t.bg;
+            document.getElementById('generateBtn').textContent = t.generate;
+            document.getElementById('checkBtn').textContent = t.check;
+            document.getElementById('clearBtn').textContent = t.clear;
+            const emptyEl = document.getElementById('emptyMessage');
+            if (emptyEl) emptyEl.textContent = t.empty;
+            document.getElementById('horizTitle').textContent = t.horiz;
+            document.getElementById('vertTitle').textContent = t.vert;
+            document.getElementById('winTitle').textContent = t.winTitle;
+            document.getElementById('winDesc').textContent = t.winDesc;
+            document.getElementById('modalCloseBtn').textContent = t.playAgain;
+        }
+        languageSelect.addEventListener('change', () => applyLanguage(languageSelect.value));
+
+        // Painel de Cores
+        function applyAccentColor(hex) {
+            const root = document.documentElement;
+            root.style.setProperty('--accent-color', hex);
+            root.style.setProperty('--accent-hover', hex);
+            root.style.setProperty('--accent-text', hex);
+            root.style.setProperty('--accent-soft', `${hex}33`);
+            customColorPicker.value = hex;
+        }
+        document.querySelectorAll('[data-theme]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const th = presetThemes[btn.dataset.theme];
+                if (!th) return;
+                const root = document.documentElement;
+                root.style.setProperty('--accent-color', th.accent);
+                root.style.setProperty('--accent-hover', th.hover);
+                root.style.setProperty('--accent-soft', th.soft);
+                root.style.setProperty('--accent-text', th.text);
+                root.style.setProperty('--active-cell-bg', th.active);
+                customColorPicker.value = th.accent;
+            });
+        });
+        customColorPicker.addEventListener('input', () => applyAccentColor(customColorPicker.value));
+
+        // Ponteiro de Mouse Virtual
+        const virtualPointer = document.getElementById('virtualPointer');
+        const togglePointerBtn = document.getElementById('togglePointerBtn');
+        const pointerControls = document.getElementById('pointerControls');
+        let pointerEnabled = false;
+        let ptrX = Math.floor(window.innerWidth / 2);
+        let ptrY = Math.floor(window.innerHeight / 2);
+
+        function updatePointerPos() {
+            ptrX = Math.max(8, Math.min(window.innerWidth - 8, ptrX));
+            ptrY = Math.max(8, Math.min(window.innerHeight - 8, ptrY));
+            virtualPointer.style.left = `${ptrX}px`;
+            virtualPointer.style.top = `${ptrY}px`;
+        }
+
+        togglePointerBtn.addEventListener('click', () => {
+            pointerEnabled = !pointerEnabled;
+            virtualPointer.style.display = pointerEnabled ? 'block' : 'none';
+            pointerControls.classList.toggle('hidden', !pointerEnabled);
+            updatePointerPos();
+            applyLanguage(languageSelect.value);
+        });
+
+        function movePointer(dx, dy) {
+            ptrX += dx;
+            ptrY += dy;
+            updatePointerPos();
+        }
+
+        function triggerVirtualClick() {
+            virtualPointer.classList.add('clicking');
+            setTimeout(() => virtualPointer.classList.remove('clicking'), 120);
+            virtualPointer.style.display = 'none';
+            const target = document.elementFromPoint(ptrX, ptrY);
+            virtualPointer.style.display = pointerEnabled ? 'block' : 'none';
+            if (target) {
+                target.click();
+                if (typeof target.focus === 'function') target.focus();
+            }
+        }
+
+        document.getElementById('ptrUp').addEventListener('click', () => movePointer(0, -28));
+        document.getElementById('ptrDown').addEventListener('click', () => movePointer(0, 28));
+        document.getElementById('ptrLeft').addEventListener('click', () => movePointer(-28, 0));
+        document.getElementById('ptrRight').addEventListener('click', () => movePointer(28, 0));
+        document.getElementById('ptrClick').addEventListener('click', triggerVirtualClick);
+
+        // Imagem de Fundo
+        function applyBackgroundImage(rawUrl) {
+            const cleanUrl = (rawUrl || '').trim();
+            if (!cleanUrl) {
+                document.documentElement.style.setProperty('--bg-image-url', 'none');
+                bgStatusText.textContent = 'OK';
+                return;
+            }
+            const tester = new Image();
+            tester.onload = () => {
+                document.documentElement.style.setProperty('--bg-image-url', `url("${cleanUrl}")`);
+                bgStatusText.textContent = 'OK';
+            };
+            tester.onerror = () => {
+                document.documentElement.style.setProperty('--bg-image-url', 'none');
+                bgStatusText.textContent = 'Fallback';
+            };
+            tester.src = cleanUrl;
+        }
+        bgUrlInput.addEventListener('change', () => applyBackgroundImage(bgUrlInput.value));
+        applyBackgroundImage(bgUrlInput.value);
+
+        // Origem de Palavras
         wordSourceSelect.addEventListener('change', () => {
             const s = wordSourceSelect.value;
             customWordsArea.classList.toggle('hidden', s !== 'custom');
@@ -371,11 +660,24 @@
             }).filter(Boolean);
         }
 
-        function getRandomWordBank() {
-            const q=+wordCountInput.value, min=+minLengthInput.value, max=+maxLengthInput.value;
-            let f = defaultWords.filter(x=>x.word.length>=min && x.word.length<=max);
-            for(let i=f.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[f[i],f[j]]=[f[j],f[i]];}
-            return f.slice(0,Math.min(q,f.length));
+        function getLanguageWords(shuffle) {
+            const lang = languageSelect.value || 'pt';
+            const bank = wordBanksByLang[lang] || wordBanksByLang.pt;
+            const min = Math.max(2, +minLengthInput.value || 3);
+            const max = Math.max(min, +maxLengthInput.value || 10);
+            const qty = Math.max(2, Math.min(20, +wordCountInput.value || 10));
+
+            let pool = bank.filter(item => item.word.length >= min && item.word.length <= max);
+            if (pool.length < 2) pool = [...bank];
+
+            if (shuffle) {
+                pool = [...pool];
+                for (let i = pool.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [pool[i], pool[j]] = [pool[j], pool[i]];
+                }
+            }
+            return pool.slice(0, qty);
         }
 
         function initGrid() { grid=Array(gridSize).fill(null).map(()=>Array(gridSize).fill(null)); placedWords=[]; completedWordsSet.clear(); }
@@ -464,12 +766,12 @@
             const v=placedWords.filter(w=>w.direction==='vertical').sort((a,b)=>a.number-b.number);
             h.forEach(w=>{
                 const li=document.createElement('li'); li.className='clue-item p-1.5 rounded cursor-pointer hover:bg-slate-100 text-slate-700 leading-tight';
-                li.innerHTML=`<span class="font-bold text-amber-700">${w.number}.</span> ${w.clue}`; li.dataset.id=w.id; li.addEventListener('click',()=>focusWord(w));
+                li.innerHTML=`<span class="font-bold">${w.number}.</span> ${w.clue}`; li.dataset.id=w.id; li.addEventListener('click',()=>focusWord(w));
                 cluesHorizontalEl.appendChild(li);
             });
             v.forEach(w=>{
                 const li=document.createElement('li'); li.className='clue-item p-1.5 rounded cursor-pointer hover:bg-slate-100 text-slate-700 leading-tight';
-                li.innerHTML=`<span class="font-bold text-amber-700">${w.number}.</span> ${w.clue}`; li.dataset.id=w.id; li.addEventListener('click',()=>focusWord(w));
+                li.innerHTML=`<span class="font-bold">${w.number}.</span> ${w.clue}`; li.dataset.id=w.id; li.addEventListener('click',()=>focusWord(w));
                 cluesVerticalEl.appendChild(li);
             });
         }
@@ -500,7 +802,7 @@
             inp.value=inp.value.toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^A-Z]/g,"");
             const val=inp.value; td.classList.remove('cell-error');
             if(val){
-                if(val!==grid[r][c].letter){ td.classList.add('cell-error'); playSound('error'); }
+                if(val!==grid[r][c].letter) td.classList.add('cell-error');
                 checkWordCompletions();
                 const next=activeDirection==='horizontal'?getCellInput(r,c+1):getCellInput(r+1,c);
                 if(next){ setActiveCell(parseInt(next.dataset.row),parseInt(next.dataset.col)); next.focus(); }
@@ -508,7 +810,6 @@
         }
 
         function checkWordCompletions() {
-            let newDone=false;
             placedWords.forEach(w=>{
                 if(completedWordsSet.has(w.id)) return;
                 let ok=true;
@@ -517,7 +818,7 @@
                     const inp=getCellInput(wr,wc); if(!inp || inp.value.toUpperCase()!==w.word[i]){ ok=false; break; }
                 }
                 if(ok){
-                    completedWordsSet.add(w.id); newDone=true;
+                    completedWordsSet.add(w.id);
                     for(let i=0;i<w.word.length;i++){
                         const wr=w.direction==='horizontal'?w.row:w.row+i, wc=w.direction==='horizontal'?w.col+i:w.col;
                         getCellInput(wr,wc).parentElement.classList.add('word-complete');
@@ -525,10 +826,7 @@
                     const clue=document.querySelector(`.clue-item[data-id="${w.id}"]`); if(clue) clue.classList.add('completed-clue');
                 }
             });
-            if(newDone){
-                if(completedWordsSet.size===placedWords.length){ playSound('gameWin'); winModal.classList.remove('hidden'); }
-                else playSound('wordSuccess');
-            }
+            if(placedWords.length > 0 && completedWordsSet.size===placedWords.length) winModal.classList.remove('hidden');
         }
 
         function handleKeyDown(e) {
@@ -555,7 +853,7 @@
                     if(v===grid[r][c].letter) cor++; else if(v) td.classList.add('cell-error');
                 }
             }
-            alert(`Verificação:\nAcertos: ${cor} de ${total} letras.`);
+            alert(`${cor}/${total}`);
         }
 
         function clearGrid() {
@@ -564,15 +862,15 @@
         }
 
         function exitGame() {
-            crosswordContainer.innerHTML='<p class="text-slate-500 font-medium my-12 text-center text-sm">Jogo encerrado.</p>';
-            cluesHorizontalEl.innerHTML=''; cluesVerticalEl.innerHTML=''; grid=[]; placedWords=[]; completedWordsSet.clear();
+            crosswordContainer.innerHTML=''; cluesHorizontalEl.innerHTML=''; cluesVerticalEl.innerHTML='';
+            grid=[]; placedWords=[]; completedWordsSet.clear();
         }
 
         generateBtn.addEventListener('click', () => {
             gridSize=+gridSizeSelect.value; let list=[]; const src=wordSourceSelect.value;
-            if(src==='random') list=getRandomWordBank();
-            else if(src==='default') list=[...defaultWords];
-            else if(src==='custom'){ list=parseCustomWords(customWordsTextarea.value); if(list.length<2){alert('Insira pelo menos 2 palavras válidas!');return;} }
+            if(src==='random') list=getLanguageWords(true);
+            else if(src==='default') list=getLanguageWords(false);
+            else if(src==='custom'){ list=parseCustomWords(customWordsTextarea.value); if(list.length<2) return; }
             fillGrid(list); renderGrid();
         });
 
